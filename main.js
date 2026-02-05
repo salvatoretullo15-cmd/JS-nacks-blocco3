@@ -1,5 +1,5 @@
 //inizializzo la somma
-let somma=0
+const somma=0
 //avvio del ciclo
 for (let i = 0 ; i<10 ; i++) {
     //prompt dei numeri
